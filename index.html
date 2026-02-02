@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Customer Issue Tracker</title>
+</head>
+<body>
+    <header>
+        <h1> Customer Issue Tracker</h1>
+        <p>Log, track and resolve customer issues</p>
+    </header>
+<!--Main Content-->
+<main>
+  <section aria-labelledby="create-issue-title">
+    <h2 id="create-issue-title">Create New Issue</h2>
+    
+    <form id="issue-form">
+    <div>
+        <label for="title">Issue Title</label><br/>
+        <input type="text" id="title" name="title" required>
+    </div>
+    <div>
+        <label for="description">Description</label><br/>
+        <textarea id="description" name="description" rows="4" required></textarea>
+    </div>
+    <div>
+        <label for ="category">Category</label><br/>
+        <select id="category" name="category" required>
+         <option value="">Select Category</option>
+            <option value="Technical">Technical</option>
+            <option value="Billing">Billing</option>
+            <option value="Account">Account</option>
+            <option value="other">Other</option>
+        </select>
+    </div>
+    <div>
+       <label for="priority">Priority</label><br/>
+       <select id="priority" name="priority" required>
+       <option value="">Select Priority</option>
+       <option value="">All</option>
+       <option value="">High</option>
+       <option value="">Medium</option>
+       <option value="">Low</option>
+       </select>
+    </div>
+    <button type="submit">Add Issue</button>
+</section>
+<!-- Issue List -->
+<section aria-labelledby="issue-list-title">
+    <h3 id="issue-list-title">Issues</h3>
+
+    <ul id="issues-list">
+     <!-- Issue items will be injected here by JavaScript -->
+    </ul>
+</section>
+    </form>
+</main>   
+<!--Footer--> 
+  <footer>
+    <p>&copy 2026 Customer Issue Tracker</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
